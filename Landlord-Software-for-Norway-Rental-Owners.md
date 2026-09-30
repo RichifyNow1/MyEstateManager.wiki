@@ -1,4 +1,4 @@
-Landlord software helps rental owners organize tenants, rent records, leases, maintenance requests, documents, and property activity. MyEstateManager gives Norway-focused landlords a structured digital workspace for daily rental management.
+[[text](url)](https://myestatemanager.co/) Landlord software helps rental owners organize tenants, rent records, leases, maintenance requests, documents, and property activity. MyEstateManager gives Norway-focused landlords a structured digital workspace for daily rental management.
 
 [Book Demo](https://myestatemanager.co/contact)
 Landlord software for organized rental ownership
